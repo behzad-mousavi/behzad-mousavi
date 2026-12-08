@@ -9,4 +9,4 @@ Below you can find a summary of what I am engaging with right now:
 
 - 🔭 I’m currently working on mostly Go and Python projects, 
 - 🌱 I’m currently learning deep Software Engineering foundations, optimized AI driven development approaches, my personal open-sourced projects, and a tiny bit of Front End development as a part of my daily working routine
-- ⚡ Fun fact: I find most of the fun facts people re-tell about themselved unfunny
+- ⚡ Fun fact: I find most of the fun facts unfunny
